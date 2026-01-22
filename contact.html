@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us | RWC</title>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+        :root { --skyblue: #87CEEB; --pink: #FF69B4; --soft-pink: #FFF0F5; --text-dark: #2d3436; }
+        body { margin: 0; font-family: 'Poppins', sans-serif; background: #fcfcfc; }
+        nav { display: flex; justify-content: space-between; align-items: center; padding: 15px 8%; background: white; position: fixed; width: 100%; top: 0; z-index: 2000; box-shadow: 0 4px 15px rgba(0,0,0,0.05); box-sizing: border-box; }
+        .logo { font-family: 'Playfair Display', serif; font-size: 1.8rem; color: var(--skyblue); text-decoration: none; font-weight: bold; }
+        .logo span { color: var(--pink); }
+        .nav-links { display: flex; list-style: none; gap: 25px; }
+        .nav-links a { text-decoration: none; color: var(--text-dark); font-weight: 600; }
+        
+        .page-header { padding: 160px 8% 60px; text-align: center; }
+        section { padding: 40px 8%; }
+        .contact-container { display: grid; grid-template-columns: 1fr 1fr; gap: 60px; }
+        .info-box { background: white; padding: 40px; border-radius: 30px; box-shadow: 0 10px 30px rgba(0,0,0,0.05); }
+        .contact-item { display: flex; gap: 20px; margin-bottom: 30px; }
+        .contact-item i { color: var(--pink); font-size: 1.5rem; }
+        .partner-tags { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 20px; }
+        .tag { background: var(--soft-pink); color: var(--pink); padding: 5px 15px; border-radius: 50px; font-weight: 600; font-size: 0.8rem; }
+        footer { background: #2d3436; color: white; padding: 40px 8%; text-align: center; }
+        @media (max-width: 992px) { .contact-container { grid-template-columns: 1fr; } .nav-links { display: none; } }
+    </style>
+</head>
+<body>
+    <nav>
+        <a href="index.html" class="logo">RWC<span>Care</span></a>
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="programs.html">Programs</a></li>
+            <li><a href="get-involved.html">join us</a></li>
+            <li><a href="contact.html" style="color: var(--pink);">Contact</a></li>
+        </ul>
+    </nav>
+
+    <header class="page-header">
+        <h1 style="font-family: 'Playfair Display'; color: var(--skyblue);">Get In Touch</h1>
+        <p>We are based in Kayole, Nairobi. Reach out to us for support or partnership.</p>
+    </header>
+
+    <section>
+        <div class="contact-container">
+            <div class="info-box">
+                <h2 style="font-family: 'Playfair Display'; color: var(--pink);">Contact Information</h2>
+                <div class="contact-item">
+                    <i class="fas fa-phone-alt"></i>
+                    <div><strong>Phone</strong><br>0713 172 002 / 0753 194 324</div>
+                </div>
+                <div class="contact-item">
+                    <i class="fas fa-envelope"></i>
+                    <div><strong>Email</strong><br>refugewomencare@gmail.com</div>
+                </div>
+                <div class="contact-item">
+                    <i class="fas fa-map-marker-alt"></i>
+                    <div><strong>Location</strong><br>Nyando Road, Kayole, Embakasi Central, Nairobi, Kenya.</div>
+                </div>
+            </div>
+
+            <div class="info-box" style="border-top: 5px solid var(--skyblue);">
+                <h2 style="font-family: 'Playfair Display'; color: var(--skyblue);">Our Network</h2>
+                <p>We work closely with national and international stakeholders to ensure the safety and empowerment of refugee women.</p>
+                <strong>Key Partners:</strong>
+                <div class="partner-tags">
+                    <span class="tag">UNHCR</span><span class="tag">DRS</span><span class="tag">HIAS</span><span class="tag">UN Women</span><span class="tag">FEMNET</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer><p>&copy; 2025 Refugee Women Care (RWC). All rights reserved.</p></footer>
+</body>
+</html>
