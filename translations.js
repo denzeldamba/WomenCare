@@ -429,6 +429,113 @@ const translations = {
             allRightsReserved: "جميع الحقوق محفوظة.",
             copyright: "© 2026 Refugee Women Care (RWC)."
         }
+    },
+    
+    rw: {
+        // Navigation
+        nav: {
+            home: "Ahabanza",
+            about: "Ibyerekeye Twe",
+            programs: "Gahunda",
+            join: "Dufatanye",
+            contact: "Twandikire",
+            donate: "Tanga"
+        },
+        // Home Page
+        home: {
+            heroTitle: "Kwemera Inzira y'Abagore B'imfubyi mu Bwiyunge.",
+            heroSubtitle: "Refugee Women Care (RWC) ni ishyirahamwe ry'abagore b'imfubyi mu Kenya riharanira guha ubushobozi abantu no guteza imbere amahoro binyuze mu gukira hamwe.",
+            fullStory: "Inkuru Yacu Yuzuye",
+            whoWeAre: "Turibo",
+            unityAcrossBorders: "Ubwiyunge mu Bwoba",
+            whoWeAreText1: "RWC yavutse mu buhanga bw'abantu bavuye mu gihugu cyabo no mu nzitane, ikunga abayobozi b'abagore n'abasigaye bavuye mu DRC, Burundi, Etiyopiya, na Somaliya.",
+            whoWeAreText2: "Intumbero yacu ni ugufasha ab'imfubyi n'abantu b'abo gukomeza ubuzima bw'icyubahiro, ubwiyunge, n'amahoro binyuze mu guha ubushobozi no guhamagara.",
+            learnMore: "Menya byinshi →",
+            survivorsSupported: "Abasigaye Barashyigikiwe",
+            nationalities: "Ubwenegihugu",
+            registered: "Kwiyandikisha",
+            ourImpactPillars: "Inkingi z'Ingaruka Zacu",
+            peaceBuilding: "Guteza Imbere Amahoro",
+            peaceBuildingDesc: "Gufunga amahuriro hagati y'abaturage kugira ngo tugabanye imvururu z'inyamanswa no guteza imbere ubwiyunge.",
+            traumaHealing: "Gukira Ubwoba",
+            traumaHealingDesc: "Gufasha abasigaye b'intambara n'ubugome mu mutwe no kwerekana inkuru zabo.",
+            livelihoods: "Ubuzima",
+            livelihoodsDesc: "Kwigisha ubuhanga mu kudoda no gukora sabuni kugira ngo dufashanye abagore gukomeza ubwigenge.",
+            advocacy: "Guhamagara",
+            advocacyDesc: "Gukomeza uburenganzira no gutanga uburezi bw'amategeko ku mimerere y'ab'imfubyi.",
+            supportMission: "Shyigikira Intumbero Yacu",
+            supportText: "Ubufasha bwawe butufasha guha ikigo cy'ubufasha gikomeye mu Nairobi.",
+            donateViaTill: "TANGA UKORESHEJE NOMERO YA TILL",
+            organizationName: "Ishyirahamwe ry'Abagore B'imfubyi",
+            footerDesc: "Duharanira icyubahiro no guha ubushobozi abagore basigaye b'intambara.",
+            quickLinks: "Ihuza vya Vuba",
+            ourStory: "Inkuru Yacu",
+            programs: "Gahunda"
+        },
+        // About Page
+        about: {
+            pageTitle: "Inkuru Yacu n'Intumbero",
+            whoAreWe: "Turibo?",
+            whoAreWeText: "RWC yavutse mu buhanga bw'abantu bavuye mu gihugu cyabo, b'intambara, n'ubugome buvuka ku gitsina. Dukunga abayobozi b'abagore n'abasigaye bavuye mu mahanga atandukanye harimo DRC, Burundi, Etiyopiya, na Somaliya kugira ngo dufashanye gukira hamwe no guhuza.",
+            ourVision: "Intumbero Yacu",
+            visionText: "Gufasha ab'imfubyi n'abantu b'abo gukomeza ubuzima bw'icyubahiro, ubwiyunge, n'amahoro.",
+            ourMission: "Intumbero Yacu",
+            missionText: "Gufasha ubwiyunge binyuze mu guha ubushobozi, guhamagara, n'ibikorwa byihangana.",
+            mainObjectives: "Intumbero Zacu Z'ibanze",
+            empowerment: "Guhana Ubushobozi:",
+            empowermentText: "Kwigisha ubuhanga n'ubucuruzi.",
+            advocacyObj: "Guhamagara:",
+            advocacyText: "Gukomeza uburenganzira n'ubuzima bw'abagore b'imfubyi.",
+            socialCohesion: "Ubwiyunge mu Bwoba:",
+            socialCohesionText: "Guteza imbere amahoro n'abantu b'abo.",
+            leadership: "Ubuyobozi:",
+            leadershipText: "Gufasha guhuza n'gufata ibyemezo."
+        },
+        // Programs Page
+        programs: {
+            pageTitle: "Dukora Iki",
+            pageSubtitle: "Guhindura ubwoba kuba ubushobozi binyuze mu gahunda z'abaturage ziteganijwe neza.",
+            peacebuilding: "Guteza Imbere Amahoro",
+            peacebuildingText: "\"Imiryango y'Abagore y'Amahoro\" yacu ifunga amahuriro hagati y'abaturage kugira ngo tugabanye imvururu z'inyamanswa no guteza imbere ubwiyunge. Twemera ko abagore bamaze amahoro, abaturage bose bakurikira.",
+            traumaHealing: "Gukira Ubwoba",
+            traumaHealingText: "Tugira ubufasha bw'ubwoba n'ubwoba, imiryango y'inkuru, n'ubwoba bw'ubwoba bw'ubwoba bwateguwe neza k'abasigaye b'intambara n'ubugome buvuka ku gitsina (GBV).",
+            livelihoods: "Ubuzima",
+            livelihoodsText: "Ubwigenge mu by'ubukungu ni bwo bw'ibanze mu cyubahiro. Tugira amahugurwa y'ubuhanga mu kudoda, gukora sabuni, ubucuruzi, n'ibikoresho bya digital kugira ngo dufashanye gukomeza ubwigenge."
+        },
+        // Get Involved Page
+        getInvolved: {
+            pageTitle: "Gutegura Ejo Hazaza",
+            pageSubtitle: "Ubufasha bwawe butufasha guhinduka kuva mu muryango w'abaturage kugera ku kigo cy'ubufasha gikomeye.",
+            futureProjects: "Proje Zacu z'Ejo Hazaza",
+            newRefugeeSupport: "Gufasha Ab'imfubyi Bashya",
+            newRefugeeText: "Waba wagiye mu Kenya? Dufatanye mu muryango wacu w'abaturage kugira ngo tugire inama z'ibanze ku kwiyandikisha kwa UNHCR n'ubufasha bwihuse.",
+            joinWhatsApp: "Dufatanye mu Muryango wa WhatsApp",
+            permanentCenter: "Ikigo cy'Ubufasha Gikomeye",
+            permanentCenterText: "Gushyiraho ikigo cy'amahugurwa mu Nairobi k'abagore b'imfubyi n'abantu b'abo bari mu kaga.",
+            digitalLiteracy: "Ubwoba bwa Digital",
+            digitalLiteracyText: "Gutezimbere gahunda z'ururimi n'ikoranabuhanga kugira ngo abagore bashobore guhagararira mu by'ubukungu by'iki gihe.",
+            advocacyDocs: "Filime z'Ubwoba",
+            advocacyDocsText: "Gukora ibikoresho bya media kugira ngo dukomeze no gukumira uburenganzira bw'abana n'abagore b'imfubyi mu turere tw'umudugudu.",
+            quote: "Umufubyi Ntacyo Yavuzwe N'Inzira Yavuyeho, Ahubwo N'Ejo Hazaza Yashyizeho."
+        },
+        // Contact Page
+        contact: {
+            pageTitle: "Twandikire",
+            pageSubtitle: "Turimo mu Kayole, Nairobi. Twandikire kugira ngo tugire ubufasha cyangwa ubufatanye.",
+            contactInfo: "Amakuru y'Ubwoba",
+            phone: "Telefoni",
+            email: "Email",
+            location: "Aho Turi",
+            ourNetwork: "Urubuga Rwacu",
+            networkText: "Dukorana neza n'abantu b'ibanze n'abandi b'ibanze mu karere kugira ngo dufashe gukomeza ubwoba no guha ubushobozi abagore b'imfubyi.",
+            keyPartners: "Abafatanyabikorwa b'ibanze:"
+        },
+        // Common
+        common: {
+            contactUs: "Twandikire",
+            allRightsReserved: "Uburenganzira bwose burabitswe.",
+            copyright: "© 2026 Refugee Women Care (RWC)."
+        }
     }
 };
 
@@ -450,6 +557,8 @@ function detectLanguage() {
         'fr': 'fr',
         'sw': 'sw',
         'ar': 'ar',
+        'rw': 'rw',
+        'kin': 'rw',
         'en': 'en'
     };
     
