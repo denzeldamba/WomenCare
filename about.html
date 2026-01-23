@@ -6,73 +6,104 @@
     <title>About Us | Refugee Women Care (RWC)</title>
     <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
-    <style>
-        :root { --skyblue: #87CEEB; --deep-skyblue: #00BFFF; --pink: #FF69B4; --soft-pink: #FFF0F5; --text-dark: #2d3436; --white: #ffffff; --transition: all 0.4s cubic-bezier(0.165, 0.84, 0.44, 1); }
-        body { margin: 0; font-family: 'Poppins', sans-serif; color: var(--text-dark); line-height: 1.8; background-color: #fcfcfc; }
-        nav { display: flex; justify-content: space-between; align-items: center; padding: 15px 8%; background: rgba(255, 255, 255, 0.95); backdrop-filter: blur(10px); position: fixed; width: 100%; top: 0; z-index: 2000; box-shadow: 0 4px 15px rgba(135, 206, 235, 0.15); box-sizing: border-box; }
-        .logo { font-family: 'Playfair Display', serif; font-size: 1.8rem; color: var(--skyblue); font-weight: bold; text-decoration: none; }
-        .logo span { color: var(--pink); }
-        .nav-links { display: flex; list-style: none; gap: 25px; align-items: center; margin: 0; }
-        .nav-links a { text-decoration: none; color: var(--text-dark); font-weight: 600; font-size: 0.9rem; transition: var(--transition); }
-        .nav-links a:hover { color: var(--pink); }
-        
-        .page-header { padding: 160px 8% 60px; background: linear-gradient(rgba(135,206,235,0.1), rgba(255,105,180,0.1)); text-align: center; }
-        .page-header h1 { font-family: 'Playfair Display', serif; font-size: 3rem; color: var(--skyblue); }
-        
-        section { padding: 60px 8%; }
-        .content-card { background: white; padding: 50px; border-radius: 40px; box-shadow: 0 15px 40px rgba(0,0,0,0.05); margin-bottom: 40px; }
-        .objective-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 20px; margin-top: 30px; }
-        .obj-item { background: var(--soft-pink); padding: 20px; border-radius: 20px; border-left: 4px solid var(--pink); }
-        footer { background: #2d3436; color: white; padding: 40px 8%; text-align: center; }
-        
-        @media (max-width: 992px) { .nav-links { display: none; } }
-    </style>
+    <link rel="stylesheet" href="styles.css">
 </head>
 <body>
     <nav>
-        <a href="index.html" class="logo">RWC<span>Care</span></a>
-        <ul class="nav-links">
-            <li><a href="index.html">Home</a></li>
-            <li><a href="about.html" style="color: var(--pink);">About Us</a></li>
-            <li><a href="programs.html">Programs</a></li>
-            <li><a href="get-involved.html">Get Involved</a></li>
-            <li><a href="contact.html">Contact</a></li>
+        <a href="index.html">
+            <img src="looog.jpeg" alt="RWC Care Logo" class="logo-img">
+        </a>
+        <div style="display: flex; align-items: center; gap: 15px;">
+            <div class="lang-switcher">
+                <button class="lang-btn active" data-lang="en">EN</button>
+                <button class="lang-btn" data-lang="fr">FR</button>
+                <button class="lang-btn" data-lang="sw">SW</button>
+                <button class="lang-btn" data-lang="ar">AR</button>
+            </div>
+            <div class="menu-toggle" id="menuToggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+        <ul class="nav-links" id="navLinks">
+            <li><a href="index.html" data-i18n="nav.home">Home</a></li>
+            <li><a href="about.html" style="color: var(--pink);" data-i18n="nav.about">About Us</a></li>
+            <li><a href="programs.html" data-i18n="nav.programs">Programs</a></li>
+            <li><a href="get-involved.html" data-i18n="nav.join">join us</a></li>
+            <li><a href="contact.html" data-i18n="nav.contact">Contact</a></li>
         </ul>
     </nav>
 
     <header class="page-header">
-        <h1>Our Story & Mission</h1>
+        <h1 data-i18n="about.pageTitle">Our Story & Mission</h1>
         <div style="width: 80px; height: 4px; background: var(--pink); margin: 0 auto; border-radius: 10px;"></div>
     </header>
 
     <section>
         <div class="content-card">
-            <h2 style="font-family: 'Playfair Display'; color: var(--pink);">Who Are We?</h2>
-            <p>RWC was born from lived experiences of displacement, conflict, and gender-based violence. We bring together women leaders and survivors from various nationalities including <strong>DRC, Burundi, Ethiopia, and Somalia</strong> to promote collective healing and unity.</p>
+            <h2 style="font-family: 'Playfair Display'; color: var(--pink);" data-i18n="about.whoAreWe">Who Are We?</h2>
+            <p data-i18n="about.whoAreWeText">RWC was born from lived experiences of displacement, conflict, and gender-based violence. We bring together women leaders and survivors from various nationalities including <strong>DRC, Burundi, Ethiopia, and Somalia</strong> to promote collective healing and unity.</p>
             
             <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 40px; margin-top: 30px;">
                 <div>
-                    <h3 style="color: var(--skyblue);">Our Vision</h3>
-                    <p>To empower refugee and host communities to live in dignity, solidarity, and peace.</p>
+                    <h3 style="color: var(--skyblue);" data-i18n="about.ourVision">Our Vision</h3>
+                    <p data-i18n="about.visionText">To empower refugee and host communities to live in dignity, solidarity, and peace.</p>
                 </div>
                 <div>
-                    <h3 style="color: var(--skyblue);">Our Mission</h3>
-                    <p>To support solidarity through capacity building, advocacy, and sustainable initiatives.</p>
+                    <h3 style="color: var(--skyblue);" data-i18n="about.ourMission">Our Mission</h3>
+                    <p data-i18n="about.missionText">To support solidarity through capacity building, advocacy, and sustainable initiatives.</p>
                 </div>
             </div>
         </div>
 
         <div class="content-card">
-            <h2 style="font-family: 'Playfair Display'; color: var(--pink);">Our Main Objectives</h2>
+            <h2 style="font-family: 'Playfair Display'; color: var(--pink);" data-i18n="about.mainObjectives">Our Main Objectives</h2>
             <div class="objective-grid">
-                <div class="obj-item"><strong>Empowerment:</strong> Training in vocational skills and entrepreneurship.</div>
-                <div class="obj-item"><strong>Advocacy:</strong> Defending rights and welfare of refugee women.</div>
-                <div class="obj-item"><strong>Social Cohesion:</strong> Promoting peace with host communities.</div>
-                <div class="obj-item"><strong>Leadership:</strong> Fostering networking and decision-making.</div>
+                <div class="obj-item">
+                    <strong data-i18n="about.empowerment">Empowerment:</strong> 
+                    <span data-i18n="about.empowermentText">Training in vocational skills and entrepreneurship.</span>
+                </div>
+                <div class="obj-item">
+                    <strong data-i18n="about.advocacyObj">Advocacy:</strong> 
+                    <span data-i18n="about.advocacyText">Defending rights and welfare of refugee women.</span>
+                </div>
+                <div class="obj-item">
+                    <strong data-i18n="about.socialCohesion">Social Cohesion:</strong> 
+                    <span data-i18n="about.socialCohesionText">Promoting peace with host communities.</span>
+                </div>
+                <div class="obj-item">
+                    <strong data-i18n="about.leadership">Leadership:</strong> 
+                    <span data-i18n="about.leadershipText">Fostering networking and decision-making.</span>
+                </div>
             </div>
         </div>
     </section>
 
-    <footer><p>&copy; 2025 Refugee Women Care (RWC). All rights reserved.</p></footer>
+    <footer>
+        <p><span data-i18n="common.copyright">© 2025 Refugee Women Care (RWC).</span> <span data-i18n="common.allRightsReserved">All rights reserved.</span></p>
+    </footer>
+
+    <script src="translations.js"></script>
+    <script>
+        // Mobile menu toggle
+        const menuToggle = document.getElementById('menuToggle');
+        const navLinks = document.getElementById('navLinks');
+        
+        if (menuToggle) {
+            menuToggle.addEventListener('click', function() {
+                menuToggle.classList.toggle('active');
+                navLinks.classList.toggle('active');
+            });
+            
+            // Close menu when clicking on a link
+            navLinks.querySelectorAll('a').forEach(link => {
+                link.addEventListener('click', function() {
+                    menuToggle.classList.remove('active');
+                    navLinks.classList.remove('active');
+                });
+            });
+        }
+    </script>
 </body>
 </html>

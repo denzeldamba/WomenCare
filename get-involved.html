@@ -5,73 +5,92 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Get Involved | RWC</title>
     <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
-    <style>
-        :root { --skyblue: #87CEEB; --pink: #FF69B4; --soft-pink: #FFF0F5; --text-dark: #2d3436; }
-        body { margin: 0; font-family: 'Poppins', sans-serif; }
-        nav { display: flex; justify-content: space-between; align-items: center; padding: 15px 8%; background: white; position: fixed; width: 100%; top: 0; z-index: 2000; box-shadow: 0 4px 15px rgba(0,0,0,0.05); box-sizing: border-box; }
-        .logo { font-family: 'Playfair Display', serif; font-size: 1.8rem; color: var(--skyblue); text-decoration: none; font-weight: bold; }
-        .logo span { color: var(--pink); }
-        .nav-links { display: flex; list-style: none; gap: 25px; }
-        .nav-links a { text-decoration: none; color: var(--text-dark); font-weight: 600; }
-        
-        .page-header { padding: 160px 8% 60px; text-align: center; background: linear-gradient(rgba(135,206,235,0.2), white); }
-        section { padding: 60px 8%; }
-        .future-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 30px; }
-        .future-card { padding: 30px; border-radius: 30px; background: white; border: 1px solid var(--soft-pink); box-shadow: 0 10px 20px rgba(0,0,0,0.02); }
-        .quote-box { background: var(--skyblue); color: white; padding: 40px; border-radius: 40px; text-align: center; font-style: italic; font-size: 1.4rem; margin-top: 50px; }
-        footer { background: #2d3436; color: white; padding: 40px 8%; text-align: center; }
-        
-        /* Support Button Styling */
-        .btn-support { display: inline-block; margin-top: 15px; padding: 10px 20px; background: #25D366; color: white; text-decoration: none; border-radius: 25px; font-weight: 600; font-size: 0.9rem; }
-        
-        @media (max-width: 992px) { .nav-links { display: none; } }
-    </style>
+    <link rel="stylesheet" href="styles.css">
 </head>
 <body>
     <nav>
-        <a href="index.html" class="logo">RWC<span>Care</span></a>
-        <ul class="nav-links">
-            <li><a href="index.html">Home</a></li>
-            <li><a href="about.html">About Us</a></li>
-            <li><a href="programs.html">Programs</a></li>
-            <li><a href="get-involved.html" style="color: var(--pink);">join us</a></li>
-            <li><a href="contact.html">Contact</a></li>
+        <a href="index.html">
+            <img src="looog.jpeg" alt="RWC Care Logo" class="logo-img">
+        </a>
+        <div style="display: flex; align-items: center; gap: 15px;">
+            <div class="lang-switcher">
+                <button class="lang-btn active" data-lang="en">EN</button>
+                <button class="lang-btn" data-lang="fr">FR</button>
+                <button class="lang-btn" data-lang="sw">SW</button>
+                <button class="lang-btn" data-lang="ar">AR</button>
+            </div>
+            <div class="menu-toggle" id="menuToggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+        <ul class="nav-links" id="navLinks">
+            <li><a href="index.html" data-i18n="nav.home">Home</a></li>
+            <li><a href="about.html" data-i18n="nav.about">About Us</a></li>
+            <li><a href="programs.html" data-i18n="nav.programs">Programs</a></li>
+            <li><a href="get-involved.html" style="color: var(--pink);" data-i18n="nav.join">join us</a></li>
+            <li><a href="contact.html" data-i18n="nav.contact">Contact</a></li>
         </ul>
     </nav>
 
     <header class="page-header">
-        <h1 style="font-family: 'Playfair Display'; color: var(--skyblue);">Building the Future</h1>
-        <p>Your support helps us transition from a community group to a permanent resource center.</p>
+        <h1 style="font-family: 'Playfair Display'; color: var(--skyblue);" data-i18n="getInvolved.pageTitle">Building the Future</h1>
+        <p data-i18n="getInvolved.pageSubtitle">Your support helps us transition from a community group to a permanent resource center.</p>
     </header>
 
     <section>
-        <h2 style="font-family: 'Playfair Display'; text-align: center; color: var(--pink); margin-bottom: 40px;">Our Future Projects</h2>
+        <h2 style="font-family: 'Playfair Display'; text-align: center; color: var(--pink); margin-bottom: 40px;" data-i18n="getInvolved.futureProjects">Our Future Projects</h2>
         <div class="future-grid">
             <div class="future-card" style="border: 2px solid var(--skyblue);">
-                <h3 style="color: var(--pink);">New Refugee Support</h3>
-                <p>Are you a new arrival in Kenya? Join our community group for direct guidance on <strong>UNHCR registration</strong> and immediate assistance.</p>
-                <a href="https://chat.whatsapp.com/CV4J22A7oL82F3oeMiOL8h" class="btn-support">Join WhatsApp Group</a>
+                <h3 style="color: var(--pink);" data-i18n="getInvolved.newRefugeeSupport">New Refugee Support</h3>
+                <p data-i18n="getInvolved.newRefugeeText">Are you a new arrival in Kenya? Join our community group for direct guidance on <strong>UNHCR registration</strong> and immediate assistance.</p>
+                <a href="https://chat.whatsapp.com/CV4J22A7oL82F3oeMiOL8h" class="btn-support" data-i18n="getInvolved.joinWhatsApp">Join WhatsApp Group</a>
             </div>
 
             <div class="future-card">
-                <h3 style="color: var(--skyblue);">Permanent Resource Center</h3>
-                <p>Establishing a vocational learning hub in Nairobi for refugee women and vulnerable host community members.</p>
+                <h3 style="color: var(--skyblue);" data-i18n="getInvolved.permanentCenter">Permanent Resource Center</h3>
+                <p data-i18n="getInvolved.permanentCenterText">Establishing a vocational learning hub in Nairobi for refugee women and vulnerable host community members.</p>
             </div>
             <div class="future-card">
-                <h3 style="color: var(--skyblue);">Digital Literacy</h3>
-                <p>Developing language and technology programs to ensure women can compete in the modern economy.</p>
+                <h3 style="color: var(--skyblue);" data-i18n="getInvolved.digitalLiteracy">Digital Literacy</h3>
+                <p data-i18n="getInvolved.digitalLiteracyText">Developing language and technology programs to ensure women can compete in the modern economy.</p>
             </div>
             <div class="future-card">
-                <h3 style="color: var(--skyblue);">Advocacy Documentaries</h3>
-                <p>Producing media to defend and protect the rights of refugee children and women in urban spaces.</p>
+                <h3 style="color: var(--skyblue);" data-i18n="getInvolved.advocacyDocs">Advocacy Documentaries</h3>
+                <p data-i18n="getInvolved.advocacyDocsText">Producing media to defend and protect the rights of refugee children and women in urban spaces.</p>
             </div>
         </div>
 
         <div class="quote-box">
-            "A Refugee Is Not Defined By The Journey She Has Fled, But The Future She Dares To Build."
+            <span data-i18n="getInvolved.quote">"A Refugee Is Not Defined By The Journey She Has Fled, But The Future She Dares To Build."</span>
         </div>
     </section>
 
-    <footer><p>&copy; 2025 Refugee Women Care (RWC). All rights reserved.</p></footer>
+    <footer>
+        <p><span data-i18n="common.copyright">© 2025 Refugee Women Care (RWC).</span> <span data-i18n="common.allRightsReserved">All rights reserved.</span></p>
+    </footer>
+
+    <script src="translations.js"></script>
+    <script>
+        // Mobile menu toggle
+        const menuToggle = document.getElementById('menuToggle');
+        const navLinks = document.getElementById('navLinks');
+        
+        if (menuToggle) {
+            menuToggle.addEventListener('click', function() {
+                menuToggle.classList.toggle('active');
+                navLinks.classList.toggle('active');
+            });
+            
+            // Close menu when clicking on a link
+            navLinks.querySelectorAll('a').forEach(link => {
+                link.addEventListener('click', function() {
+                    menuToggle.classList.remove('active');
+                    navLinks.classList.remove('active');
+                });
+            });
+        }
+    </script>
 </body>
 </html>

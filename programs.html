@@ -6,68 +6,90 @@
     <title>Our Programs | RWC</title>
     <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
-    <style>
-        /* Shared Styles */
-        :root { --skyblue: #87CEEB; --pink: #FF69B4; --soft-pink: #FFF0F5; --text-dark: #2d3436; }
-        body { margin: 0; font-family: 'Poppins', sans-serif; background: #fcfcfc; }
-        nav { display: flex; justify-content: space-between; align-items: center; padding: 15px 8%; background: white; position: fixed; width: 100%; top: 0; z-index: 2000; box-shadow: 0 4px 15px rgba(0,0,0,0.05); box-sizing: border-box; }
-        .logo { font-family: 'Playfair Display', serif; font-size: 1.8rem; color: var(--skyblue); text-decoration: none; font-weight: bold;}
-        .logo span { color: var(--pink); }
-        .nav-links { display: flex; list-style: none; gap: 25px; }
-        .nav-links a { text-decoration: none; color: var(--text-dark); font-weight: 600; }
-        
-        .page-header { padding: 160px 8% 60px; text-align: center; background: var(--soft-pink); }
-        section { padding: 60px 8%; }
-        .program-row { display: grid; grid-template-columns: 1fr 1fr; gap: 50px; align-items: center; margin-bottom: 80px; }
-        .program-text h2 { font-family: 'Playfair Display'; color: var(--skyblue); font-size: 2.2rem; }
-        .program-icon { font-size: 4rem; color: var(--pink); opacity: 0.3; }
-        footer { background: #2d3436; color: white; padding: 40px 8%; text-align: center; }
-        @media (max-width: 992px) { .program-row { grid-template-columns: 1fr; text-align: center; } .nav-links { display: none; } }
-    </style>
+    <link rel="stylesheet" href="styles.css">
 </head>
 <body>
     <nav>
-        <a href="index.html" class="logo">RWC<span>Care</span></a>
-        <ul class="nav-links">
-            <li><a href="index.html">Home</a></li>
-            <li><a href="about.html">About Us</a></li>
-            <li><a href="programs.html" style="color: var(--pink);">Programs</a></li>
-            <li><a href="get-involved.html">join us</a></li>
-            <li><a href="contact.html">Contact</a></li>
+        <a href="index.html">
+            <img src="looog.jpeg" alt="RWC Care Logo" class="logo-img">
+        </a>
+        <div style="display: flex; align-items: center; gap: 15px;">
+            <div class="lang-switcher">
+                <button class="lang-btn active" data-lang="en">EN</button>
+                <button class="lang-btn" data-lang="fr">FR</button>
+                <button class="lang-btn" data-lang="sw">SW</button>
+                <button class="lang-btn" data-lang="ar">AR</button>
+            </div>
+            <div class="menu-toggle" id="menuToggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+        <ul class="nav-links" id="navLinks">
+            <li><a href="index.html" data-i18n="nav.home">Home</a></li>
+            <li><a href="about.html" data-i18n="nav.about">About Us</a></li>
+            <li><a href="programs.html" style="color: var(--pink);" data-i18n="nav.programs">Programs</a></li>
+            <li><a href="get-involved.html" data-i18n="nav.join">join us</a></li>
+            <li><a href="contact.html" data-i18n="nav.contact">Contact</a></li>
         </ul>
     </nav>
 
     <header class="page-header">
-        <h1 style="font-family: 'Playfair Display'; color: var(--skyblue);">What We Do</h1>
-        <p>Transforming trauma into empowerment through structured community programs.</p>
+        <h1 style="font-family: 'Playfair Display'; color: var(--skyblue);" data-i18n="programs.pageTitle">What We Do</h1>
+        <p data-i18n="programs.pageSubtitle">Transforming trauma into empowerment through structured community programs.</p>
     </header>
 
     <section>
         <div class="program-row">
             <div class="program-text">
-                <h2>Peacebuilding</h2>
-                <p>Our <strong>"Women's Circles for Peace"</strong> create bridges between communities to reduce tribal tensions and foster peaceful cohabitation. We believe that when women lead peace, the whole community follows.</p>
+                <h2 data-i18n="programs.peacebuilding">Peacebuilding</h2>
+                <p data-i18n="programs.peacebuildingText">Our "Women's Circles for Peace" create bridges between communities to reduce tribal tensions and foster peaceful cohabitation. We believe that when women lead peace, the whole community follows.</p>
             </div>
             <i class="fas fa-dove program-icon"></i>
         </div>
 
         <div class="program-row" style="direction: rtl;">
             <div class="program-text" style="direction: ltr;">
-                <h2>Trauma Healing</h2>
-                <p>We provide psychosocial support, storytelling circles, and mental health awareness specifically tailored for survivors of war and gender-based violence (GBV).</p>
+                <h2 data-i18n="programs.traumaHealing">Trauma Healing</h2>
+                <p data-i18n="programs.traumaHealingText">We provide psychosocial support, storytelling circles, and mental health awareness specifically tailored for survivors of war and gender-based violence (GBV).</p>
             </div>
             <i class="fas fa-heartbeat program-icon"></i>
         </div>
 
         <div class="program-row">
             <div class="program-text">
-                <h2>Livelihoods</h2>
-                <p>Economic independence is key to dignity. We offer vocational training in <strong>tailoring, soap making, crafts, and digital services</strong> to foster self-reliance.</p>
+                <h2 data-i18n="programs.livelihoods">Livelihoods</h2>
+                <p data-i18n="programs.livelihoodsText">Economic independence is key to dignity. We offer vocational training in <strong>tailoring, soap making, crafts, and digital services</strong> to foster self-reliance.</p>
             </div>
             <i class="fas fa-hand-holding-heart program-icon"></i>
         </div>
     </section>
 
-    <footer><p>&copy; 2025 Refugee Women Care (RWC). All rights reserved.</p></footer>
+    <footer>
+        <p><span data-i18n="common.copyright">© 2025 Refugee Women Care (RWC).</span> <span data-i18n="common.allRightsReserved">All rights reserved.</span></p>
+    </footer>
+
+    <script src="translations.js"></script>
+    <script>
+        // Mobile menu toggle
+        const menuToggle = document.getElementById('menuToggle');
+        const navLinks = document.getElementById('navLinks');
+        
+        if (menuToggle) {
+            menuToggle.addEventListener('click', function() {
+                menuToggle.classList.toggle('active');
+                navLinks.classList.toggle('active');
+            });
+            
+            // Close menu when clicking on a link
+            navLinks.querySelectorAll('a').forEach(link => {
+                link.addEventListener('click', function() {
+                    menuToggle.classList.remove('active');
+                    navLinks.classList.remove('active');
+                });
+            });
+        }
+    </script>
 </body>
 </html>
